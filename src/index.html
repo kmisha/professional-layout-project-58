@@ -10,20 +10,161 @@
     <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
-    <header class="light">
+    <header class="pattern light">
         <div class="container">
-            <!-- header -->
+            <h1><span class="accent">Когнитивные<br>искажения</span><br>в программировании</h1>
+            <img class="hero" src="images/main.png" alt="Разработчик за ноутбуком">
+            <div class="columns">
+                <p>Мы, разработчики, часто сталкиваемся с проблемами, которые идут вразрез с нашей продуктивностью. Но мы часто игнорируем целостную картину. Некоторые из этих проблем малозаметны, некоторые существенны. Иногда с ними можно как-то справиться, а иногда, к сожалению, нет.</p>
+                <div>
+                    <p>Вместе они формируют что-то вроде замкнутого цикла, и это может привести к длительной потере продуктивности, багам и бесконечному разочарованию.</p>
+                    <p>Если мы сможем минимизировать воздействие одного или нескольких из этих факторов, то сможем сломать и цикл, а остатки нейтрализовать.</p>
+                    <a class="button" href="#navigation">Подробнее</a>
+                </div>
+            </div>
         </div>
     </header>
     <main>
-        <section class="container">
-            <h2>Что же это такое, когнитивные искажения?</h2>
+        <section id="preview-image" class="container preview">
+            <h2>Что же это такое,<br><span class="accent">когнитивные искажения?</span></h2>
+            <p>Что такое когнитивные искажения. Petrovna Channel</p>
+            <a href="https://youtu.be/jie9AizBqss?feature=shared" target="_blank" rel="noopener noreferrer">
+                <img class="shadow" src="images/preview.png" width="919" height="517" alt="Посмотреть видео о когнитивных искажениях на YouTube">
+            </a>
         </section>
-        <!-- navigation -->
-        <!-- biases -->
+        <nav id="navigation" class="dark">
+            <div class="container cards">
+                <h2><span class="accent">5 когнитивных искажений</span> о существовании которых стоит помнить</h2>
+                <a class="card light" href="#ikea-effect">
+                    <span class="number">1</span>
+                    <h3>Эффект ИКЕА</h3>
+                    <p>Вы переоцениваете собственные решения, и, как следствие, недооцениваете решения других.</p>
+                </a>
+                <a class="card light" href="#premature-optimization">
+                    <span class="number">2</span>
+                    <h3>Преждевременная оптимизация</h3>
+                    <p>Вы оптимизируете что-то задолго до того, как в этом появляется необходимость.</p>
+                </a>
+                <a class="card light" href="#distortion-of-novelty">
+                    <span class="number">3</span>
+                    <h3>Искажение новизны</h3>
+                    <p>Вы даёте более высокую оценку тем событиям, которые произошли недавно, и недооцениваете более старые.</p>
+                </a>
+                <a class="card light" href="#hyperbolic-depreciation">
+                    <span class="number">4</span>
+                    <h3>Гиперболическое обесценивание</h3>
+                    <p>Вы гонитесь за немедленной маленькой выгодой и игнорируете более крупную, недоступную сейчас, но доступную в будущем.</p>
+                </a>
+                <a class="card light" href="#errors-in-planning">
+                    <span class="number">5</span>
+                    <h3>Ошибка планирования</h3>
+                    <p>Неправильно рассчитывать время необходимое для завершения задачи.</p>
+                </a>
+            </div>
+        </nav>
+        <section id="ikea-effect" class="pattern light">
+            <div class="container">
+                <div class="intro">
+                    <img class="shadow" src="images/1.png" alt="Разработчик рассматривает собранную своими руками мебель">
+                    <div>
+                        <p class="label">Когнитивные искажения</p>
+                        <h2>Эффект ИКЕА</h2>
+                        <p class="lead">Вы переоцениваете собственные решения, и, как следствие, недооцениваете решения других.</p>
+                    </div>
+                </div>
+                <h3 class="manifestation">Как проявляется</h3>
+                <div class="columns">
+                    <p>Когнитивное искажение называется так из-за того, что потребители зачастую предпочитают покупать товары, которые они могут собрать сами, а не уже собранные кем-то.</p>
+                    <p>Мы склонны переоценивать наши собственные решения и недооценивать решения других. Если вы когда-то работали в компании, которая использовала тупой внутренний инструмент вместо более удобного готового решения, вы понимаете, о чём я говорю.</p>
+                </div>
+            </div>
+        </section>
+        <section id="premature-optimization" class="pattern brown">
+            <div class="container">
+                <div class="intro">
+                    <img class="shadow" src="images/2.png" alt="Запуск ракеты с экрана ноутбука">
+                    <div>
+                        <p class="label">Когнитивные искажения</p>
+                        <h2>Преждевременная оптимизация</h2>
+                        <p class="lead">Вы оптимизируете что-то задолго до того, как в этом появляется необходимость.</p>
+                    </div>
+                </div>
+                <h3 class="manifestation">Как проявляется</h3>
+                <div class="columns">
+                    <p>Если вы добавите аэродинамический спойлер к своему старому автомобилю вместо ремонта мотора, то автомобиль не станет быстрее.</p>
+                    <p>Отличный пример: писать максимально подточенный и высокопроизводительный код для всего лишь экспериментального проекта.</p>
+                </div>
+            </div>
+        </section>
+        <section id="distortion-of-novelty" class="pattern light">
+            <div class="container">
+                <div class="intro">
+                    <img class="shadow" src="images/3.png" alt="Новая идея и корзина со старыми идеями">
+                    <div>
+                        <p class="label">Когнитивные искажения</p>
+                        <h2>Искажение новизны</h2>
+                        <p class="lead">Вы даёте более высокую оценку тем событиям, которые произошли недавно, и недооцениваете более старые.</p>
+                    </div>
+                </div>
+                <h3 class="manifestation">Как проявляется</h3>
+                <div class="columns">
+                    <p>Часто это искажение настигает нас, когда нужно решение проблемы и… о! Мы как раз только что решили подобную проблему! Давайте использовать это же решение, потому что оно сработало, и мы помним как!</p>
+                    <p>Вы замечаете, что пользуетесь теми же рабочими методиками раз за разом? Если да, возможно, вы смотрите на разные проблемы под одним и тем же углом.</p>
+                </div>
+            </div>
+        </section>
+        <section id="hyperbolic-depreciation" class="pattern brown">
+            <div class="container">
+                <div class="intro">
+                    <img class="shadow" src="images/4.png" alt="Монеты у подножия горы и сундук с сокровищами за горой">
+                    <div>
+                        <p class="label">Когнитивные искажения</p>
+                        <h2>Гиперболическое обесценивание</h2>
+                        <p class="lead">Вы гонитесь за немедленной маленькой выгодой и игнорируете более крупную, недоступную сейчас, но доступную в будущем.</p>
+                    </div>
+                </div>
+                <h3 class="manifestation">Как проявляется</h3>
+                <div class="columns">
+                    <p>Вы когда-нибудь откладывали написание теста? Ловили себя на использовании клавиш-стрелок в Vim? Поздравляю, у вас наблюдается гиперболическое обесценивание.</p>
+                    <p>Немедленная выгода от использования чего-то быстродоступного значительно смягчает боль, которую нужно перетерпеть, чтобы усвоить правильный синтаксис для перемещения на нужную строчку. Но как только вы поймёте как перемещаться быстрее, выгода в будущем намного выше. В итоге вы сохраните много времени.</p>
+                </div>
+            </div>
+        </section>
+        <section id="errors-in-planning" class="pattern light">
+            <div class="container">
+                <div class="intro">
+                    <img class="shadow" src="images/5.png" alt="Планирование задач с часами и блокнотом">
+                    <div>
+                        <p class="label">Когнитивные искажения</p>
+                        <h2>Ошибка планирования</h2>
+                        <p class="lead">Неправильно рассчитывать время необходимое для завершения задачи.</p>
+                    </div>
+                </div>
+                <h3 class="manifestation">Как проявляется</h3>
+                <div class="columns">
+                    <p>Одно из искажений, которое должно признать большинство из нас. И менеджеры проекта, и сами пользователи продукта — все склонны ставить сроки, в которые невозможно закончить запланированное.</p>
+                    <div><p>Это отлично выражается в старом афоризме:</p><p>Первые 90% готового кода отнимают первые 90% времени разработки. Оставшиеся 10% отнимают вторые 90% времени разработки.</p></div>
+                </div>
+            </div>
+        </section>
     </main>
     <footer class="container">
-        <!-- footer -->
+        <div class="columns dark subscribe">
+            <h3>Хотите узнать больше?<br>Подпишитесь на обновления</h3>
+            <form>
+                <label for="email">Электронная почта</label>
+                <div class="field">
+                    <input id="email" type="email" placeholder="Ваша электронная почта" required>
+                    <button class="send" type="submit" aria-label="Подписаться"></button>
+                </div>
+                <p>Подписываясь, вы принимаете <a href="https://ru.hexlet.io/pages/tos">правила сервиса</a></p>
+            </form>
+        </div>
+        <div class="credits">
+            <p>© 2026 Михаил Колесников</p>
+            <p>По материалам статьи <a href="https://medium.com/hackernoon/cognitive-biases-in-programming-5e937707c27b">Yash Ranadive Cognitive Biases in Programming</a></p>
+            <p><a href="https://ru.hexlet.io/">Курсы программирования Hexlet</a></p>
+        </div>
     </footer>
 </body>
 </html>

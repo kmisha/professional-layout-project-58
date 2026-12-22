@@ -2,29 +2,20 @@
 
 [![hexlet-check](https://github.com/kmisha/professional-layout-project-58/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/kmisha/professional-layout-project-58/actions)
 
-Создайте и опубликуйте свою первую вёрстку. В проекте вы примените знания, пройденные в курсах. Используете позиционирование и встретитесь с основными задачами, которые решаются с помощью Flex. Во время вёрстки вы узнаете о распространённых когнитивных искажениях и научитесь их преодолевать.
+[Открыть сайт на Surge](https://kmisha-cognitive-biases.surge.sh/)
 
-Учебный проект Хекслета: https://ru.hexlet.io/programs/professional-layout
-Как это должно работать: https://files.hexlet.app/a/t4iwus
+Лендинг о пяти когнитивных искажениях в программировании. Карточки ведут к описаниям и примерам. Форма подписки демонстрационная и не сохраняет адреса.
 
-## Стек
+## Запуск
 
-- HTML и CSS
+Откройте `src/index.html` в браузере. Для загрузки шрифтов Google Fonts нужен доступ к интернету.
 
-## Установка
+Для проверки HTML и CSS установите Node.js и npm, затем выполните в корне проекта
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
-
-```bash
-git clone https://github.com/kmisha/professional-layout-project-58.git
-cd professional-layout-project-58
+```sh
+make install
+make lint
 ```
-
-## Использование
-
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
-
----
 
 <details>
 <summary>Автоматические тесты Хекслета</summary>
