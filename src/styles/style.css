@@ -303,3 +303,7 @@ section .columns > div > p:last-child {
 .credits a {
   color: var(--blue);
 }
+
+.container ul {
+  margin-block: 1em calc(1em + 1px);
+}
