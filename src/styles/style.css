@@ -34,6 +34,7 @@ h1 {
 }
 
 h2 {
+  color: var(--primary);
   font-size: 60px;
 }
 
@@ -51,7 +52,9 @@ h3 {
   background-color: var(--light);
 }
 
-p {
+.columns p,
+.card p,
+.intro p {
   margin: 0;
 }
 
@@ -148,6 +151,12 @@ header .columns {
   grid-template-columns: repeat(3, 1fr);
   gap: 20px 30px;
   padding-top: 200px;
+}
+
+.intro h2,
+.preview h2,
+.cards h2 {
+  color: inherit;
 }
 
 .cards h2 {
